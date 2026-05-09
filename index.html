@@ -1,0 +1,256 @@
+export default function SocialStudiesWebsite() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-red-50 text-gray-800">
+      {/* Header */}
+      <header className="bg-gradient-to-r from-blue-700 to-red-600 text-white shadow-xl">
+        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row items-center justify-between">
+          <div>
+            <h1 className="text-4xl font-bold tracking-wide">सामाजिक अध्ययन शैक्षिक पोर्टल</h1>
+            <p className="text-lg mt-2 opacity-90">
+              अध्ययन सामग्री, परियोजना, नोट्स तथा डिजिटल स्रोतहरूको संग्रह
+            </p>
+          </div>
+
+          <nav className="mt-4 md:mt-0 flex gap-4 text-lg font-medium">
+            <a href="#home" className="hover:text-yellow-300 transition">गृहपृष्ठ</a>
+            <a href="#materials" className="hover:text-yellow-300 transition">सामग्री</a>
+            <a href="#upload" className="hover:text-yellow-300 transition">अपलोड</a>
+            <a href="#gallery" className="hover:text-yellow-300 transition">ग्यालेरी</a>
+            <a href="#contact" className="hover:text-yellow-300 transition">सम्पर्क</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section id="home" className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 className="text-5xl font-extrabold text-blue-800 leading-tight">
+            आधुनिक सामाजिक अध्ययन शिक्षणका लागि डिजिटल प्लेटफर्म
+          </h2>
+          <p className="mt-6 text-lg leading-8 text-gray-700">
+            यहाँ कक्षा ६ देखि १० सम्मका सामाजिक अध्ययन विषयका नोट्स, परियोजना कार्य,
+            नक्सा, प्रस्तुतीकरण, भिडियो, क्विज तथा शैक्षिक सामग्रीहरू व्यवस्थित रूपमा
+            संकलन र साझा गर्न सकिन्छ।
+          </p>
+
+          <div className="mt-8 flex gap-4 flex-wrap">
+            <button className="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-2xl shadow-lg text-lg">
+              सामग्री हेर्नुहोस्
+            </button>
+
+            <button className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-2xl shadow-lg text-lg">
+              नयाँ सामग्री अपलोड गर्नुहोस्
+            </button>
+          </div>
+        </div>
+
+        <div className="bg-white rounded-3xl shadow-2xl p-6 border border-blue-100">
+          <img
+            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop"
+            alt="Education"
+            className="rounded-2xl w-full h-[420px] object-cover"
+          />
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="bg-white py-16">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-14">
+            <h2 className="text-4xl font-bold text-blue-800">मुख्य विशेषताहरू</h2>
+            <p className="mt-4 text-lg text-gray-600">
+              विद्यार्थी, शिक्षक तथा अनुसन्धानकर्ताका लागि उपयोगी डिजिटल सुविधा
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-blue-50 rounded-3xl p-8 shadow-lg hover:scale-105 transition">
+              <div className="text-5xl mb-4">📚</div>
+              <h3 className="text-2xl font-bold text-blue-700">अध्ययन सामग्री</h3>
+              <p className="mt-4 leading-7 text-gray-700">
+                नोट्स, पाठ योजना, प्रस्तुतीकरण, प्रश्नोत्तर तथा अभ्यास सामग्रीहरू।
+              </p>
+            </div>
+
+            <div className="bg-red-50 rounded-3xl p-8 shadow-lg hover:scale-105 transition">
+              <div className="text-5xl mb-4">🗺️</div>
+              <h3 className="text-2xl font-bold text-red-700">नक्सा तथा चित्र</h3>
+              <p className="mt-4 leading-7 text-gray-700">
+                नेपालको नक्सा, ऐतिहासिक स्थल, सांस्कृतिक सम्पदा र इन्फोग्राफिक्स।
+              </p>
+            </div>
+
+            <div className="bg-yellow-50 rounded-3xl p-8 shadow-lg hover:scale-105 transition">
+              <div className="text-5xl mb-4">🎥</div>
+              <h3 className="text-2xl font-bold text-yellow-700">भिडियो तथा क्विज</h3>
+              <p className="mt-4 leading-7 text-gray-700">
+                इन्टरएक्टिभ भिडियो, MCQ क्विज तथा खेलमार्फत सिकाइ अनुभव।
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Materials */}
+      <section id="materials" className="py-16 bg-gradient-to-r from-blue-100 to-red-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex items-center justify-between flex-wrap gap-4 mb-10">
+            <div>
+              <h2 className="text-4xl font-bold text-blue-800">लोकप्रिय सामग्री</h2>
+              <p className="text-gray-700 mt-2">CDC Nepal पाठ्यक्रम आधारित सामग्रीहरू</p>
+            </div>
+
+            <input
+              type="text"
+              placeholder="सामग्री खोज्नुहोस्..."
+              className="px-5 py-3 rounded-2xl border border-gray-300 shadow-md w-full md:w-80"
+            />
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: "नेपालको संविधान",
+                desc: "संविधानका प्रमुख विशेषता तथा नागरिक अधिकार",
+                icon: "📘"
+              },
+              {
+                title: "दिगो विकास",
+                desc: "SDGs तथा सामाजिक विकाससँग सम्बन्धित सामग्री",
+                icon: "🌍"
+              },
+              {
+                title: "नेपालको भूगोल",
+                desc: "प्रदेश, नदीनाला, हिमाल तथा भू-आकृति",
+                icon: "🏔️"
+              }
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-3xl shadow-xl overflow-hidden hover:-translate-y-2 transition"
+              >
+                <div className="p-8">
+                  <div className="text-5xl">{item.icon}</div>
+                  <h3 className="text-2xl font-bold mt-5 text-blue-800">{item.title}</h3>
+                  <p className="mt-4 text-gray-700 leading-7">{item.desc}</p>
+
+                  <button className="mt-6 bg-blue-700 hover:bg-blue-800 text-white px-5 py-2 rounded-xl">
+                    हेर्नुहोस्
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Upload Section */}
+      <section id="upload" className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="text-center mb-10">
+            <h2 className="text-4xl font-bold text-red-700">शैक्षिक सामग्री अपलोड</h2>
+            <p className="mt-3 text-gray-600 text-lg">
+              PDF, PPT, DOC, भिडियो तथा अन्य अध्ययन सामग्री अपलोड गर्नुहोस्
+            </p>
+          </div>
+
+          <div className="bg-gradient-to-r from-blue-50 to-red-50 rounded-3xl shadow-2xl p-10 border border-gray-200">
+            <div className="grid md:grid-cols-2 gap-8">
+              <input
+                type="text"
+                placeholder="सामग्री शीर्षक"
+                className="p-4 rounded-2xl border border-gray-300"
+              />
+
+              <select className="p-4 rounded-2xl border border-gray-300">
+                <option>कक्षा छनोट गर्नुहोस्</option>
+                <option>कक्षा ६</option>
+                <option>कक्षा ७</option>
+                <option>कक्षा ८</option>
+                <option>कक्षा ९</option>
+                <option>कक्षा १०</option>
+              </select>
+            </div>
+
+            <textarea
+              placeholder="सामग्री विवरण लेख्नुहोस्"
+              rows="5"
+              className="mt-6 w-full p-4 rounded-2xl border border-gray-300"
+            ></textarea>
+
+            <div className="mt-6 border-2 border-dashed border-blue-400 rounded-3xl p-10 text-center bg-white">
+              <p className="text-xl text-gray-600">📂 फाइल यहाँ अपलोड गर्नुहोस्</p>
+              <button className="mt-5 bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-2xl shadow-lg">
+                Browse File
+              </button>
+            </div>
+
+            <button className="mt-8 w-full bg-blue-700 hover:bg-blue-800 text-white text-xl py-4 rounded-2xl shadow-xl">
+              सामग्री प्रकाशित गर्नुहोस्
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery */}
+      <section id="gallery" className="py-16 bg-gray-100">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-blue-800">शैक्षिक ग्यालेरी</h2>
+            <p className="mt-3 text-gray-600 text-lg">
+              सामाजिक अध्ययनसँग सम्बन्धित तस्वीर तथा गतिविधिहरू
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1200&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop"
+            ].map((img, index) => (
+              <img
+                key={index}
+                src={img}
+                alt="gallery"
+                className="rounded-3xl shadow-xl h-72 w-full object-cover hover:scale-105 transition"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer id="contact" className="bg-gradient-to-r from-blue-900 to-red-800 text-white py-12 mt-10">
+        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+          <div>
+            <h3 className="text-2xl font-bold">सामाजिक अध्ययन पोर्टल</h3>
+            <p className="mt-4 leading-7 text-gray-200">
+              नेपालका विद्यालय तथा शिक्षकहरूका लागि आधुनिक डिजिटल शैक्षिक प्लेटफर्म।
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-2xl font-bold">द्रुत लिंक</h3>
+            <ul className="mt-4 space-y-2 text-gray-200">
+              <li>➜ गृहपृष्ठ</li>
+              <li>➜ अध्ययन सामग्री</li>
+              <li>➜ भिडियो पाठ</li>
+              <li>➜ सम्पर्क</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-2xl font-bold">सम्पर्क</h3>
+            <p className="mt-4 text-gray-200">📧 socialstudyportal@gmail.com</p>
+            <p className="mt-2 text-gray-200">📍 आँबुखैरेनी ३,तनहुँ नेपाल</p>
+            <p className="mt-2 text-gray-200">📞 +977-9848809401</p>
+          </div>
+        </div>
+
+        <div className="text-center mt-10 border-t border-white/20 pt-6 text-gray-300">
+          © 2026 सामाजिक अध्ययन शैक्षिक पोर्टल | सबै अधिकार सुरक्षित
+        </div>
+      </footer>बिरेन्द्र प्रसाद भट्ट माध्यमिक तह सामाजिक अध्ययन शिक्षक रामशाह माध्यमिक विद्यालय आँबुखैरेनी ३ तनहुँ
+    </div>
+  );
+}
